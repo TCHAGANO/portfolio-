@@ -37,9 +37,9 @@
 - Modèles de Régression (linéaire, logistique, GLM, ANOVA)
 - Structuration des données (SQL, PostgreSQL, MCD, MLD, MPD)
 
-**Licence fondamentale de mathématiques** — Université de Bretagne Occidentale, Brest (Fév. 2024 – Juin 2025)
+**Licence de mathématiques** — Université de Bretagne Occidentale, Brest (Sept. 2024 – Mai 2025)
 
-**Licence de mathématiques fondamentales** — Université de Lomé, Togo (Sept. 2019 – Juil. 2022)
+**Licence de mathématiques** — Université de Lomé, Togo (Sept. 2019 – Juil. 2022)
 
 ---
 
@@ -67,11 +67,11 @@
 
 | Projet | Description | Technologies |
 |---|---|---|
-| [Prédiction du risque de défaut de crédit](https://github.com/TCHAGANO/crédit-risque-api) | Classification (Régression logistique, Random Forest), validation croisée, déploiement API REST | Python, Scikit-learn, FastAPI, Docker |
+| [Prédiction du risque de défaut de crédit](https://github.com/TCHAGANO/credit-risk-api) | Classification (Régression logistique, Random Forest), validation croisée, déploiement API REST | Python, Scikit-learn, FastAPI, Docker |
 | [Assistant conversationnel Text-to-SQL](https://assistant-ai-tchagnao-db.streamlit.app/) | Assistant IA pour interroger une base PostgreSQL (500 000 lignes) en langage naturel | Python, PostgreSQL, Neon Cloud, Streamlit, LLM |
-| [Enron Email Analytics](https://github.com/TCHAGANO/enron_db_project) | Application web d'e-Discovery sur 500 000 courriels | Python, Django, PostgreSQL, Docker |
+| [Enron Email Analytics](https://github.com/TCHAGANO/enron_discovery) | Application web d'e-Discovery sur 500 000 courriels | Python, Django, PostgreSQL, Docker |
 | [Analyse de churn client](https://github.com/TCHAGANO) | Segmentation K-means et prédiction du churn (10 000 clients) | R, Python, Scikit-learn |
-| [Segmentation marketing client (iFood)](https://github.com/TCHAGANO/ifood-customer-behavior-analyse) | Analyse factorielle (ACP, ACM) et modélisation prédictive (PCR, PLS) | R, ACP, ACM, PCR, PLS |
+| [Segmentation marketing client (iFood)](https://github.com/TCHAGANO/Analyse_du_comportement_client) | Analyse factorielle (ACP, ACM) et modélisation prédictive (PCR, PLS) | R, ACP, ACM, PCR, PLS |
 | [Prédiction conforme](https://github.com/TCHAGANO/Conformal-Prediction_project) | Quantification d'incertitude (SCP, CQR) | R, Python, Quantreg |
 
 ---
