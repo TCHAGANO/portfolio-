@@ -1,88 +1,69 @@
-# 👋 Bonjour, je suis Bahissou TCHAGNAO
+👋 Bonjour, je suis Bahissou TCHAGNAO
+🎓 Étudiant en Master 2 Data Science à l'Université d'Angers
 
-### 🎓 Étudiant en Master 2 Data Science à l'Université d'Angers
+LinkedIn Portfolio Démo Crédit Démo IA Email
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/bahissou-tchagnao-9a91492aa)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visiter-blue?style=flat)](https://tchagano.github.io/portfolio-/)
-[![Démo IA](https://img.shields.io/badge/Démo-Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)](https://assistant-ai-tchagnao-db.streamlit.app/)
-[![Email](https://img.shields.io/badge/Email-t.bahissou76@gmail.com-red?style=flat)](mailto:t.bahissou76@gmail.com)
+🚀 À propos de moi
+📊 Étudiant en Master 2 Data Science, formé en modélisation statistique, Machine Learning, modélisation stochastique et Business Intelligence
+🎯 À la recherche d'un stage de fin d'études de 6 mois à partir de mars 2027 en Data Science / Data Analytics
+📍 Étudiant à Angers, France — mobilité nationale
+🌱 Actuellement en train de travailler sur un projet de modélisation par chaînes de Markov cachées (Projet Annuel Tutoré)
+🎓 Formation
 
----
+Master 2 Data Science — Université d'Angers (Sept. 2026 – Sept. 2027)
 
-## 🚀 À propos de moi
+Statistique en Grande Dimension et Apprentissage (LASSO, Ridge, Elastic Net, XGBoost)
+Séries Chronologiques et Applications (ARMA, ARIMA, GARCH)
+Informatique pour le Big Data (multiprocessing, multithreading, PyTorch, calcul GPU)
+Analyse du signal en temps discret
+Apprentissage par renforcement et modèles génératifs
 
-- 📊 Étudiant en Master 2 Data Science, formé en modélisation statistique, Machine Learning, modélisation stochastique et Business Intelligence
-- 🎯 À la recherche d'un **stage de fin d'études de 6 mois à partir de mars 2027** en Data Science / Data Analytics
-- 📍 Étudiant à Angers, France — **mobilité nationale**
-- 🌱 Actuellement en train de travailler sur un projet de **modélisation par chaînes de Markov cachées** (Projet Annuel Tutoré)
+Master 1 Data Science — Université d'Angers (Sept. 2025 – Juin 2026)
 
----
+Analyse Numérique Matricielle
+Optimisation Non-Linéaire
+Statistique inférentielle
+Modélisation Stochastique 1 & 2 (chaînes de Markov, processus de Poisson, files d'attente)
+POO et Traitement des données en Python
+Datamining et Classification (ACP, AFC)
+Modèles de Régression (linéaire, logistique, GLM, ANOVA)
+Structuration des données (SQL, PostgreSQL, MCD, MLD, MPD)
 
-## 🎓 Formation
+Licence de mathématiques — Université de Bretagne Occidentale, Brest (Sept. 2024 – Mai 2025)
 
-**Master 2 Data Science** — Université d'Angers (Sept. 2026 – Sept. 2027)
-- Statistique en Grande Dimension et Apprentissage (LASSO, Ridge, Elastic Net, XGBoost)
-- Séries Chronologiques et Applications (ARMA, ARIMA, GARCH)
-- Informatique pour le Big Data (multiprocessing, multithreading, PyTorch, calcul GPU)
-- Analyse du signal en temps discret
-- Apprentissage par renforcement et modèles génératifs
+Licence de mathématiques — Université de Lomé, Togo (Sept. 2019 – Juil. 2022)
 
-**Master 1 Data Science** — Université d'Angers (Sept. 2025 – Juin 2026)
-- Analyse Numérique Matricielle
-- Optimisation Non-Linéaire
-- Statistique inférentielle
-- Modélisation Stochastique 1 & 2 (chaînes de Markov, processus de Poisson, files d'attente)
-- POO et Traitement des données en Python
-- Datamining et Classification (ACP, AFC)
-- Modèles de Régression (linéaire, logistique, GLM, ANOVA)
-- Structuration des données (SQL, PostgreSQL, MCD, MLD, MPD)
+💻 Compétences
 
-**Licence de mathématiques** — Université de Bretagne Occidentale, Brest (Sept. 2024 – Mai 2025)
+Langages & Outils : Python (Pandas, NumPy, Scikit-learn, PySpark, PyTorch), R, SQL, PostgreSQL, MySQL, FastAPI, Streamlit, Django, Docker, Git & GitHub
 
-**Licence de mathématiques** — Université de Lomé, Togo (Sept. 2019 – Juil. 2022)
+Machine Learning : Classification, régression, clustering, Random Forest, XGBoost, Ridge, LASSO, Elastic Net, validation croisée, évaluation de modèles (ROC, AUC)
 
----
+Analyse de données : Analyse exploratoire (ACP, AFC, ACM), régression, PCR, PLS, segmentation K-means et CAH, tests statistiques (Kruskal-Wallis, Dunn)
 
-## 💻 Compétences
+Modélisation stochastique : Chaînes de Markov, processus de Poisson, files d'attente, modèles de Markov cachés (HMM), simulation stochastique
 
-**Langages & Outils :** Python (Pandas, NumPy, Scikit-learn, PyTorch), R, SQL, PostgreSQL, MySQL, FastAPI, Streamlit, Django, Docker, Git & GitHub
+Calcul parallèle & GPU : Multiprocessing, multithreading, PyTorch, calcul GPU (CUDA)
 
-**Machine Learning :** Classification, régression, clustering, Random Forest, XGBoost, Ridge, LASSO, Elastic Net, validation croisée, évaluation de modèles (ROC, AUC)
+Bases de données & Big Data : PySpark, Spark MLlib, Databricks, Parquet, Delta Lake (Bronze / Silver / Gold), modélisation (MCD, MLD, MPD), SQL avancé, PostgreSQL, MySQL, Neon Cloud
 
-**Analyse de données :** Analyse exploratoire (ACP, AFC, ACM), régression, PCR, PLS, segmentation K-means, tests statistiques (Kruskal-Wallis, Dunn)
+IA & Applications : LLM (intégration API), FastAPI, Streamlit, Docker
 
-**Modélisation stochastique :** Chaînes de Markov, processus de Poisson, files d'attente, modèles de Markov cachés (HMM), simulation stochastique
+Visualisation : Matplotlib, Seaborn, ggplot2, Streamlit, Excel
 
-**Calcul parallèle & Deep Learning :** Multiprocessing, multithreading, PyTorch, calcul GPU (CUDA)
+📂 Projets phares
+Projet	Description	Technologies
+Prédiction du risque de défaut de crédit · démo	Classification (régression logistique, Random Forest, XGBoost), gestion du déséquilibre, API REST (ROC-AUC 0,947)	Python, Scikit-learn, XGBoost, FastAPI, Streamlit
+Prédiction des antécédents cardiaques (BRFSS)	2,6 M de répondants, tables Delta Bronze / Silver / Gold, régressions pénalisées et pondération des classes (rappel 78,5 %)	PySpark, Spark MLlib, Databricks
+Assistant conversationnel Text-to-SQL	Assistant IA pour interroger une base PostgreSQL (500 000 lignes) en langage naturel	Python, PostgreSQL, Neon Cloud, Streamlit, LLM
+Enron Email Analytics	Application web d'e-Discovery sur 500 000 courriels	Python, Django, PostgreSQL, Docker
+Analyse de churn client	Segmentation K-means et prédiction du churn (10 000 clients)	R, Python, Scikit-learn
+Analyse du comportement client (iFood)	ACP, ACM, régression sur le log des dépenses en vin (R² ajusté 0,86), segmentation CAH et K-means en 3 profils (ARI 0,70)	R, FactoMineR, cluster
+Prédiction conforme	Quantification d'incertitude (SCP, CQR)	R, Python, Quantreg
+📫 Me contacter
+📧 Email : t.bahissou76@gmail.com
+💼 LinkedIn : Bahissou TCHAGNAO
+🌐 Portfolio : tchagano.github.io/portfolio-
+🤖 Démo IA : assistant-ai-tchagnao-db.streamlit.app
 
-**Bases de données & Big Data :** Modélisation (MCD, MLD, MPD), SQL avancé, PostgreSQL, MySQL, Neon Cloud
-
-**IA & Applications :** LLM (intégration API), FastAPI, Streamlit, Docker
-
-**Visualisation :** Matplotlib, Seaborn, ggplot2, Streamlit, Excel
-
----
-
-## 📂 Projets phares
-
-| Projet | Description | Technologies |
-|---|---|---|
-| [Prédiction du risque de défaut de crédit](https://github.com/TCHAGANO/credit-risk-api) | Classification (Régression logistique, Random Forest), validation croisée, déploiement API REST | Python, Scikit-learn, FastAPI, Docker |
-| [Assistant conversationnel Text-to-SQL](https://assistant-ai-tchagnao-db.streamlit.app/) | Assistant IA pour interroger une base PostgreSQL (500 000 lignes) en langage naturel | Python, PostgreSQL, Neon Cloud, Streamlit, LLM |
-| [Enron Email Analytics](https://github.com/TCHAGANO/enron_discovery) | Application web d'e-Discovery sur 500 000 courriels | Python, Django, PostgreSQL, Docker |
-| [Analyse de churn client](https://github.com/TCHAGANO) | Segmentation K-means et prédiction du churn (10 000 clients) | R, Python, Scikit-learn |
-| [Segmentation marketing client (iFood)](https://github.com/TCHAGANO/Analyse_du_comportement_client) | Analyse factorielle (ACP, ACM) et modélisation prédictive (PCR, PLS) | R, ACP, ACM, PCR, PLS |
-| [Prédiction conforme](https://github.com/TCHAGANO/Conformal-Prediction_project) | Quantification d'incertitude (SCP, CQR) | R, Python, Quantreg |
-
----
-
-## 📫 Me contacter
-
-- 📧 Email : [t.bahissou76@gmail.com](mailto:t.bahissou76@gmail.com)
-- 💼 LinkedIn : [Bahissou TCHAGNAO](https://linkedin.com/in/bahissou-tchagnao-9a91492aa)
-- 🌐 Portfolio : [tchagano.github.io/portfolio-](https://tchagano.github.io/portfolio-/)
-- 🤖 Démo IA : [assistant-ai-tchagnao-db.streamlit.app](https://assistant-ai-tchagnao-db.streamlit.app/)
-
----
-
-⭐ **N'hésitez pas à explorer mes dépôts et à me contacter pour toute opportunité de stage !**
+⭐ N'hésitez pas à explorer mes dépôts et à me contacter pour toute opportunité de stage !
