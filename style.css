@@ -404,8 +404,11 @@ ul {
 .project-card p {
   color: #4a5568;
   font-size: 0.95rem;
-  margin-bottom: 1.5rem;
-  flex-grow: 1;
+  margin-bottom: 1rem;
+}
+
+.project-card > :last-child {
+  margin-top: auto;
 }
 
 .project-link {
