@@ -299,15 +299,17 @@
           </div>
           <h3>Prévision de la consommation électrique en France – RTE</h3>
           <p>
-            Analyse de données de consommation électrique françaises à fréquence 
-            demi-horaire. Étude des tendances, saisonnalités journalières et 
-            hebdomadaires, puis comparaison de modèles de prévision.
+            Analyse de la consommation électrique journalière en France (données RTE) : 
+            tendance, saisonnalité hebdomadaire et stationnarité (tests ADF et KPSS), 
+            puis comparaison de modèles AR, MA, ARMA, ARIMA et SARIMA.
           </p>
           <p>
-            Évaluation par validation à origine glissante sur un horizon de 24 heures. 
-            Le modèle ARMA saisonnier sur série différenciée par rapport à la semaine 
-            précédente a obtenu un MAPE de 1,68 % dans les expérimentations.
+            Modèle retenu : SARIMA(2,0,2)(0,1,1)<sub>7</sub>, évalué sur un échantillon test 
+            chronologique — MAPE de 0,89 % à 7 jours et de 4,74 % à 28 jours.
           </p>
+          <a href="https://github.com/TCHAGANO/Consommation_electrique.fr" target="_blank" class="project-link">
+            Voir sur GitHub →
+          </a>
         </article>
 
         <article class="project-card">
@@ -320,7 +322,7 @@
             500 000 courriels : structuration relationnelle, import par lots, 
             recherche plein texte, exploration des conversations et analyse des communications.
           </p>
-          <a href="https://github.com/WADE57/enron_discovery.git" target="_blank" class="project-link">
+          <a href="https://github.com/TCHAGANO/enron_discovery" target="_blank" class="project-link">
             Voir sur GitHub →
           </a>
         </article>
@@ -350,9 +352,6 @@
             groupes avec les tests de Kruskal-Wallis et Dunn, puis modélisation du 
             risque de départ par régression logistique.
           </p>
-          <a href="https://github.com/TCHAGANO" target="_blank" class="project-link">
-            Voir mes projets sur GitHub →
-          </a>
         </article>
 
         <article class="project-card">
@@ -370,7 +369,7 @@
             Segmentation par CAH et K-means en trois profils de clients (indice de Rand 
             ajusté de 0,70), caractérisés par des tests de Kruskal-Wallis et du khi-deux.
           </p>
-          <a href="https://github.com/TCHAGANO/Analyse_du_comportement_client.git" target="_blank" class="project-link">
+          <a href="https://github.com/TCHAGANO/Analyse_du_comportement_client" target="_blank" class="project-link">
             Voir sur GitHub →
           </a>
         </article>
