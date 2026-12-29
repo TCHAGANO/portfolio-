@@ -50,7 +50,7 @@
 
 **Machine Learning :** Classification, régression, clustering, Random Forest, XGBoost, Ridge, LASSO, Elastic Net, validation croisée, évaluation de modèles (ROC, AUC)
 
-**Analyse de données :** Analyse exploratoire (ACP, AFC, ACM), régression, PCR, PLS, segmentation K-means et CAH, tests statistiques (Kruskal-Wallis, Dunn)
+**Analyse de données :** Analyse exploratoire (ACP, AFC, ACM), régression, PCR, PLS, segmentation K-means et CAH, tests statistiques (Kruskal-Wallis, khi-deux)
 
 **Modélisation stochastique :** Chaînes de Markov, processus de Poisson, files d'attente, modèles de Markov cachés (HMM), simulation stochastique
 
@@ -73,7 +73,6 @@
 | [Assistant conversationnel Text-to-SQL](https://assistant-ai-tchagnao-db.streamlit.app/) | Assistant IA pour interroger une base PostgreSQL (500 000 lignes) en langage naturel | Python, PostgreSQL, Neon Cloud, Streamlit, LLM |
 | [Prévision de la consommation électrique (RTE)](https://github.com/TCHAGANO/Consommation_electrique.fr) | Séries temporelles journalières, tests ADF/KPSS, modèle SARIMA (MAPE 0,89 % à 7 jours) | R, forecast, tseries |
 | [Enron Email Analytics](https://github.com/TCHAGANO/enron_discovery) | Application web d'e-Discovery sur 500 000 courriels | Python, Django, PostgreSQL, Docker |
-| Analyse de churn client | Segmentation K-means et prédiction du churn (10 000 clients) | R, Python, Scikit-learn |
 | [Analyse du comportement client (iFood)](https://github.com/TCHAGANO/Analyse_du_comportement_client) | ACP, ACM, régression sur le log des dépenses en vin (R² ajusté 0,86), segmentation CAH et K-means en 3 profils (ARI 0,70) | R, FactoMineR, cluster |
 | [Prédiction conforme](https://github.com/TCHAGANO/Conformal-Prediction_project) | Quantification d'incertitude (SCP, CQR) | R, Python, Quantreg |
 
